@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <meta name="theme-color" content="#000000">
 <meta name="robots" content="noindex">
-<title>Ensayo para un mundo nuevo · Escenika Microteatro</title>
+<title>Ensayo por un mundo mejor · Escenika Microteatro</title>
 <link rel="icon" type="image/png" href="https://panel.escenikamicroteatro.com/marca/favicon-64.png">
 <!--
-  📽️ ENSAYO PARA UN MUNDO NUEVO · pantalla pública: ensayoporunmundonuevo.escenikamicroteatro.com
+  📽️ ENSAYO POR UN MUNDO MEJOR · pantalla pública: ensayoporunmundonuevo.escenikamicroteatro.com
   ─────────────────────────────────────────────────────────────────────────────────────
   Este archivo NO va en Apps Script: va en un repositorio de GitHub Pages propio (index.html), junto con el archivo CNAME.
   Pide la pantalla a la Web App del panel (99_Ensayo › paginaEnsayo_) y la muestra.
@@ -31,7 +31,7 @@
 </style>
 </head>
 <body>
-<div class="c" id="c"><img class="logo" src="https://panel.escenikamicroteatro.com/marca/escenika-blanco.png" alt="escenika" onerror="this.outerHTML='&lt;div class=&quot;lt&quot;&gt;escen&lt;i&gt;ika&lt;/i&gt;&lt;/div&gt;'"><div class="t">Ensayo para un mundo nuevo</div><div class="giro" aria-label="Cargando · Kargatzen"></div></div>
+<div class="c" id="c"><img class="logo" src="https://panel.escenikamicroteatro.com/marca/escenika-blanco.png" alt="escenika" onerror="this.outerHTML='&lt;div class=&quot;lt&quot;&gt;escen&lt;i&gt;ika&lt;/i&gt;&lt;/div&gt;'"><div class="t">Ensayo por un mundo mejor</div><div class="giro" aria-label="Cargando · Kargatzen"></div></div>
 <script>
 (function () {
   function post(datos) {
@@ -61,13 +61,13 @@
     window.google.script = script;
   }
   function fallo() {
-    document.getElementById("c").innerHTML = '<img class="logo" src="https://panel.escenikamicroteatro.com/marca/escenika-blanco.png" alt="escenika"><div class="t">Ensayo para un mundo nuevo</div><div class="aviso">No hemos podido cargar la página. Comprueba la conexión.<br><span lang="eu">Ezin izan dugu orrialdea kargatu. Egiaztatu konexioa.</span></div><button onclick="location.reload()">Volver a intentarlo · <span lang="eu">Saiatu berriro</span></button>';
+    document.getElementById("c").innerHTML = '<img class="logo" src="https://panel.escenikamicroteatro.com/marca/escenika-blanco.png" alt="escenika"><div class="t">Ensayo por un mundo mejor</div><div class="aviso">No hemos podido cargar la página. Comprueba la conexión.<br><span lang="eu">Ezin izan dugu orrialdea kargatu. Egiaztatu konexioa.</span></div><button onclick="location.reload()">Volver a intentarlo · <span lang="eu">Saiatu berriro</span></button>';
   }
   post({ tipo: "pagina", p: { accion: "ensayo" } }).then(function (r) {
     if (!r.ok) return fallo();
     instalarPuente();
     document.open(); document.write(r.html); document.close();
-    document.title = "Ensayo para un mundo nuevo · Escenika Microteatro";
+    document.title = "Ensayo por un mundo mejor · Escenika Microteatro";
   }, fallo);
 })();
 </script>
